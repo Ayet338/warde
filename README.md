@@ -1,70 +1,120 @@
-# Getting Started with Create React App
+📖 Project Overview
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+WARDE is a full-stack e-commerce web application specialized in selling flowers, plants, and gifts.
+The project is designed using a Decoupled Architecture, where the frontend and backend operate independently, ensuring scalability, maintainability, and high performance.
 
-## Available Scripts
+Frontend: React.js with Material UI (MUI)
 
-In the project directory, you can run:
+Backend: Spring Boot (Java)
 
-### `npm start`
+Database: PostgreSQL
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+The system delivers a smooth shopping experience through dynamic data fetching, modern UI components, and a clean architectural design.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
 
-### `npm test`
+✨ Key Features
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Dynamic Hero Slider
+Interactive homepage slider showcasing featured collections with smooth transitions.
 
-### `npm run build`
+Live Backend Integration
+Product data (names, prices, images) fetched dynamically from PostgreSQL via RESTful APIs.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Advanced UI/UX
+Built entirely with Material UI (MUI), featuring responsive layouts, elegant cards, and intuitive icons.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Product Categories & Filtering
+Products organized into:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+🌿 Plants
 
-### `npm run eject`
+🌸 Flowers
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+🎁 Gifts
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Wishlist & Cart Management
+Users can add products to cart or save them to a wishlist.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-## Learn More
+🛠️ Technical Stack
+Frontend
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+React.js (Functional Components)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+React Hooks: useState, useEffect
 
-### Code Splitting
+React Router
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Axios for API communication
 
-### Analyzing the Bundle Size
+Material UI (MUI)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Backend
 
-### Making a Progressive Web App
+Spring Boot (Java)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+RESTful API Architecture
 
-### Advanced Configuration
+Maven for dependency management
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Database
 
-### Deployment
+PostgreSQL
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Relational schema with constraints
 
-### `npm run build` fails to minify
+55+ product records with category relationships
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+🔁 Frontend Logic & Routing
+
+App.jsx
+Central controller handling routing and global state using Context Providers (Shop, Cart, Favorites).
+
+Products.jsx
+Fetches product data dynamically from the backend using Axios and displays it with MUI Cards.
+
+ProductDetail.jsx
+Implements dynamic routing to display detailed product information based on product ID.
+
+
+
+
+🧩 State Management & Design
+
+Global State Management
+Implemented using React Context API:
+
+CartContext
+
+FavoritesContext
+
+UI/UX Principles
+
+Mobile-first responsive design
+
+Accessibility-friendly layout
+
+Consistent visual hierarchy
+
+Custom MUI theme with floral colors (e.g. #d81b60)
+
+
+
+
+📚 Research & Learning Outcomes
+
+Throughout this project, extensive learning was achieved in:
+
+Frontend–Backend Communication
+Handling asynchronous API calls using Axios inside useEffect.
+
+Database Design
+Creating a normalized PostgreSQL schema with constraints (Foreign Keys, Checks).
+
+CORS & Integration Challenges
+Managing CORS configurations and synchronizing API responses with React state.
+
+This project significantly enhanced practical skills in full-stack integration, professional UI design, and scalable architecture.
